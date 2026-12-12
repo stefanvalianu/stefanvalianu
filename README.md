@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark-964217593.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light-964217593.svg">
-    <img src="assets/header-dark-964217593.svg" alt="ASCII art header" width="800">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark-107079368.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light-107079368.svg">
+    <img src="assets/header-dark-107079368.svg" alt="ASCII art header" width="800">
   </picture>
 </div>
 
